@@ -179,9 +179,3 @@ This project is for **educational and demonstration purposes**.
 ## 👤 Author
 
 **Akshat Mishra**
-* ✨ Optimize this README for **resume projects**
-* 🎤 Prepare **interview explanation answers**
-* 🧩 Add **architecture diagram description**
-* 🚀 Extend this to **multi-PDF + comparison mode**
-
-Just tell me 👍
